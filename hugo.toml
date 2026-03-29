@@ -17,6 +17,7 @@ defaultContentLanguageInSubdir = true
 [languages]
   [languages.zh]
     languageName = "中文"
+    contentDir = "content/zh"
     weight = 1
     title = "我的博客"
     [languages.zh.params]
@@ -44,6 +45,7 @@ defaultContentLanguageInSubdir = true
 
   [languages.en]
     languageName = "English"
+    contentDir = "content/en"
     weight = 2
     title = "My Blog"
     [languages.en.params]

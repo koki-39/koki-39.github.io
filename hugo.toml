@@ -1,5 +1,5 @@
-baseURL = "https://yourusername.github.io/blog/"
-title = "My Blog"
+baseURL = "https://github.com/koki-39/koki-39.github.io.git"
+title = "Koki Blog"
 theme = "PaperMod"
 paginate = 10
 enableRobotsTXT = true

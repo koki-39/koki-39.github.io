@@ -1,5 +1,5 @@
 baseURL = "https://koki-39.github.io/"
-title = "Koki Blog"
+title = "我的博客"
 theme = "PaperMod"
 [pagination]
   pagerSize = 10
@@ -8,81 +8,83 @@ buildDrafts = false
 buildFuture = false
 buildExpired = false
 
-defaultContentLanguage = "en"
+defaultContentLanguage = "zh"
+defaultContentLanguageInSubdir = true
 
 [minify]
   disableXML = true
   minifyOutput = true
 
-[languages.en]
-  languageCode = "en"
-  languageName = "English"
-  contentDir = "content/en"
-  weight = 1
-  title = "My Blog"
+[languages]
+  [languages.zh]
+    languageCode = "zh"
+    languageName = "中文"
+    contentDir = "content"
+    weight = 1
+    title = "我的博客"
 
-[languages.en.params]
-  description = "A personal blog about tech and life"
+  [languages.zh.params]
+    description = "技术与生活的个人博客"
 
-[[languages.en.menu.main]]
-  name = "Posts"
-  url = "/posts/"
-  weight = 10
+  [[languages.zh.menu.main]]
+    name = "文章"
+    url = "/zh/posts/"
+    weight = 10
 
-[[languages.en.menu.main]]
-  name = "Categories"
-  url = "/categories/"
-  weight = 20
+  [[languages.zh.menu.main]]
+    name = "分类"
+    url = "/zh/categories/"
+    weight = 20
 
-[[languages.en.menu.main]]
-  name = "Tags"
-  url = "/tags/"
-  weight = 30
+  [[languages.zh.menu.main]]
+    name = "标签"
+    url = "/zh/tags/"
+    weight = 30
 
-[[languages.en.menu.main]]
-  name = "Search"
-  url = "/search/"
-  weight = 40
+  [[languages.zh.menu.main]]
+    name = "搜索"
+    url = "/zh/search/"
+    weight = 40
 
-[[languages.en.menu.main]]
-  name = "About"
-  url = "/about/"
-  weight = 50
+  [[languages.zh.menu.main]]
+    name = "关于"
+    url = "/zh/about/"
+    weight = 50
 
-[languages.zh]
-  languageCode = "zh"
-  languageName = "中文"
-  contentDir = "content/zh"
-  weight = 2
-  title = "我的博客"
+  [languages.en]
+    languageCode = "en"
+    languageName = "English"
+    contentDir = "content/en"
+    weight = 2
+    title = "My Blog"
 
-[languages.zh.params]
-  description = "技术与生活的个人博客"
+  [languages.en.params]
+    description = "A personal blog about tech and life"
 
-[[languages.zh.menu.main]]
-  name = "文章"
-  url = "/zh/posts/"
-  weight = 10
+  [[languages.en.menu.main]]
+    name = "Posts"
+    url = "/en/posts/"
+    weight = 10
 
-[[languages.zh.menu.main]]
-  name = "分类"
-  url = "/zh/categories/"
-  weight = 20
+  [[languages.en.menu.main]]
+    name = "Categories"
+    url = "/en/categories/"
+    weight = 20
 
-[[languages.zh.menu.main]]
-  name = "标签"
-  url = "/zh/tags/"
-  weight = 30
+  [[languages.en.menu.main]]
+    name = "Tags"
+    url = "/en/tags/"
+    weight = 30
 
-[[languages.zh.menu.main]]
-  name = "搜索"
-  url = "/zh/search/"
-  weight = 40
+  [[languages.en.menu.main]]
+    name = "Search"
+    url = "/en/search/"
+    weight = 40
 
-[[languages.zh.menu.main]]
-  name = "关于"
-  url = "/zh/about/"
-  weight = 50
+  [[languages.en.menu.main]]
+    name = "About"
+    url = "/en/about/"
+    weight = 50
 
 [params]
   env = "production"

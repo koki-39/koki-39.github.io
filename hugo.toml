@@ -14,64 +14,75 @@ defaultContentLanguage = "en"
   disableXML = true
   minifyOutput = true
 
-[languages]
-  [languages.en]
-    languageCode = "en"
-    languageName = "English"
-    contentDir = "content/en"
-    weight = 1
-    title = "My Blog"
-    [languages.en.params]
-      description = "A personal blog about tech and life"
-    [[languages.en.menu.main]]
-      name = "Posts"
-      url = "/posts/"
-      weight = 10
-    [[languages.en.menu.main]]
-      name = "Categories"
-      url = "/categories/"
-      weight = 20
-    [[languages.en.menu.main]]
-      name = "Tags"
-      url = "/tags/"
-      weight = 30
-    [[languages.en.menu.main]]
-      name = "Search"
-      url = "/search/"
-      weight = 40
-    [[languages.en.menu.main]]
-      name = "About"
-      url = "/about/"
-      weight = 50
+[languages.en]
+  languageCode = "en"
+  languageName = "English"
+  contentDir = "content/en"
+  weight = 1
+  title = "My Blog"
 
-  [languages.zh]
-    languageCode = "zh"
-    languageName = "中文"
-    contentDir = "content/zh"
-    weight = 2
-    title = "我的博客"
-    [languages.zh.params]
-      description = "技术与生活的个人博客"
-    [[languages.zh.menu.main]]
-      name = "文章"
-      url = "/zh/posts/"
-      weight = 10
-    [[languages.zh.menu.main]]
-      name = "分类"
-      url = "/zh/categories/"
-      weight = 20
-    [[languages.zh.menu.main]]
-      name = "标签"
-      url = "/zh/tags/"
-      weight = 30
-    [[languages.zh.menu.main]]
-      name = "搜索"
-      url = "/zh/search/"
-      weight = 40
-    [[languages.zh.menu.main]]
-      name = "关于"
-      url = "/zh/about/"
-      weight = 50
+[languages.en.params]
+  description = "A personal blog about tech and life"
+
+[[languages.en.menu.main]]
+  name = "Posts"
+  url = "/posts/"
+  weight = 10
+
+[[languages.en.menu.main]]
+  name = "Categories"
+  url = "/categories/"
+  weight = 20
+
+[[languages.en.menu.main]]
+  name = "Tags"
+  url = "/tags/"
+  weight = 30
+
+[[languages.en.menu.main]]
+  name = "Search"
+  url = "/search/"
+  weight = 40
+
+[[languages.en.menu.main]]
+  name = "About"
+  url = "/about/"
+  weight = 50
+
+[languages.zh]
+  languageCode = "zh"
+  languageName = "中文"
+  contentDir = "content/zh"
+  weight = 2
+  title = "我的博客"
+
+[languages.zh.params]
+  description = "技术与生活的个人博客"
+
+[[languages.zh.menu.main]]
+  name = "文章"
+  url = "/zh/posts/"
+  weight = 10
+
+[[languages.zh.menu.main]]
+  name = "分类"
+  url = "/zh/categories/"
+  weight = 20
+
+[[languages.zh.menu.main]]
+  name = "标签"
+  url = "/zh/tags/"
+  weight = 30
+
+[[languages.zh.menu.main]]
+  name = "搜索"
+  url = "/zh/search/"
+  weight = 40
+
+[[languages.zh.menu.main]]
+  name = "关于"
+  url = "/zh/about/"
+  weight = 50
 
 [params]
   env = "production"
@@ -94,25 +105,25 @@ defaultContentLanguage = "en"
   showtoc = true
   tocopen = false
 
-  [params.assets]
-    disableHLJS = true
+[params.assets]
+  disableHLJS = true
 
-  [params.homeInfoParams]
-    Title = "你好 👋"
-    Content = "欢迎来到我的博客"
+[params.homeInfoParams]
+  Title = "你好 👋"
+  Content = "欢迎来到我的博客"
 
-  [[params.socialIcons]]
-    name = "github"
-    url = "https://github.com/yourusername"
+[[params.socialIcons]]
+  name = "github"
+  url = "https://github.com/yourusername"
 
-  [params.fuseOpts]
-    isCaseSensitive = false
-    shouldSort = true
-    location = 0
-    distance = 1000
-    threshold = 0.4
-    minMatchCharLength = 0
-    keys = ["title", "permalink", "summary", "content"]
+[params.fuseOpts]
+  isCaseSensitive = false
+  shouldSort = true
+  location = 0
+  distance = 1000
+  threshold = 0.4
+  minMatchCharLength = 0
+  keys = ["title", "permalink", "summary", "content"]
 
 [taxonomies]
   category = "categories"

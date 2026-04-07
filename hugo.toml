@@ -19,7 +19,7 @@ defaultContentLanguageInSubdir = true
   [languages.zh]
     languageCode = "zh"
     languageName = "中文"
-    contentDir = "content"
+    contentDir = "content/zh"
     weight = 1
     title = "我的博客"
 

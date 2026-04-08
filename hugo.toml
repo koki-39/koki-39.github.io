@@ -10,6 +10,7 @@ buildExpired = false
 
 defaultContentLanguage = "zh"
 defaultContentLanguageInSubdir = true
+disableDefaultLanguageRedirect = false
 
 [minify]
   disableXML = true
